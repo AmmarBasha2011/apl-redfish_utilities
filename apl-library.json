@@ -1,0 +1,20 @@
+{
+  "name": "redfish_utilities",
+  "package": "redfish-utilities",
+  "version": "1.0.0",
+  "title": "مكتبة redfish_utilities للغة APL",
+  "description": "مكتبة redfish_utilities للغة APL. كلمات عربية للغة APL تلف حزمة redfish_utilities.",
+  "entry": "redfish_utilities_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "redfish-utilities"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "redfish_utilities"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-redfish_utilities"
+}
